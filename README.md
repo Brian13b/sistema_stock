@@ -64,7 +64,7 @@ El sistema está diseñado para ser *Portable* (Self-contained). No requiere ins
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/Brian13b/sistema_stock.git](https://github.com/Brian13b/sistema_stock.git)
+   git clone https://github.com/Brian13b/sistema_stock.git
    ```
 2. Publicar como archivo único:
    ```bash
