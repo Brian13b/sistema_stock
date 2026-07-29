@@ -6,8 +6,6 @@ Un sistema integral de gestión de stock, ventas y cuentas corrientes desarrolla
 
 ## 📸 Vistas del Sistema
 
-*(Agregá tus capturas de pantalla en una carpeta llamada `assets` y actualizá estos enlaces)*
-
 ![Punto de Venta](assets/pos.png)
 > **Punto de Venta:** Interfaz ágil para facturación rápida, validación estricta de stock y soporte para carrito de compras.
 
@@ -66,7 +64,7 @@ El sistema está diseñado para ser *Portable* (Self-contained). No requiere ins
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/Brian13b/SistemaStock.git](https://github.com/Brian13b/SistemaStock.git)
+   git clone [https://github.com/Brian13b/sistema_stock.git](https://github.com/Brian13b/sistema_stock.git)
    ```
 2. Publicar como archivo único:
    ```bash
